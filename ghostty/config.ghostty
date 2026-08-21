@@ -12,7 +12,7 @@ theme = Rose Pine Moon
 unfocused-split-opacity = 0.35
 macos-titlebar-style = tabs
 macos-titlebar-proxy-icon = hidden
-macos-option-as-alt = right
+macos-option-as-alt = false
 font-family = JetBrainsMono Nerd Font Mono
 font-size = 14
 font-feature = -calt, -dlig, -liga # disable ligatures
@@ -23,6 +23,7 @@ adjust-cell-width = -5%
 keybind = global:cmd+ctrl+apostrophe=toggle_quick_terminal
 keybind = cmd+/=new_split:right
 keybind = cmd+.=new_split:down
+keybind = option+backspace=text:\x17
 # keybind = super+i=inspector:toggle
 
 # Misc
