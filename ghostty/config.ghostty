@@ -23,10 +23,11 @@ adjust-cell-width = -5%
 keybind = global:cmd+ctrl+apostrophe=toggle_quick_terminal
 keybind = cmd+/=new_split:right
 keybind = cmd+.=new_split:down
-keybind = option+backspace=text:\x17
+keybind = option+backspace=text:\x1b\x7f
 # keybind = super+i=inspector:toggle
 
 # Misc
+term = xterm-256color
 desktop-notifications = false
 window-new-tab-position = end
 scrollback-limit = 10000000
