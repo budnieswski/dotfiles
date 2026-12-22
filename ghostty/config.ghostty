@@ -20,7 +20,7 @@ font-feature = -calt, -dlig, -liga # disable ligatures
 adjust-cell-width = -5%
 
 # Keybinds
-keybind = global:cmd+ctrl+apostrophe=toggle_quick_terminal
+keybind = global:cmd+ctrl+.=toggle_quick_terminal
 keybind = cmd+/=new_split:right
 keybind = cmd+.=new_split:down
 keybind = option+backspace=text:\x1b\x7f
